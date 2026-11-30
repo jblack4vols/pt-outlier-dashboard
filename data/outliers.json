@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-11-29T07:09:37Z",
-  "next_run": "2026-11-30T07:09:37Z",
+  "generated_at": "2026-11-30T07:13:43Z",
+  "next_run": "2026-12-01T07:13:43Z",
   "channels_scanned": 1,
-  "outliers": []
+  "outliers": [
+    {
+      "video_title": "Your shoulder clicking sound can be harmful | Do this test to know #shoulders #physiotherapy",
+      "video_url": "https://www.youtube.com/watch?v=vPwyO9on2Zk",
+      "channel_name": "Curativo Clinic",
+      "channel_url": "https://www.youtube.com/channel/UCWvhAaLha1CvvVQbpUlzsXA",
+      "subscriber_count": 1430,
+      "views": 501,
+      "channel_baseline_views": 35,
+      "multiplier": 14.1,
+      "published_at": "2026-11-28",
+      "days_since_posted": 2,
+      "trigger": "fear of re-injury",
+      "why_it_worked": "The title converts a commonly ignored, benign-seeming sensation (clicking) into a potential threat, which forces viewers to self-diagnose before they even click. The phrase 'can be harmful' creates just enough uncertainty to feel personally urgent without being alarmist. The embedded test offer then provides an immediate resolution path, making the click feel low-effort and high-value.",
+      "trend_or_evergreen": "evergreen \u2014 shoulder clicking is a persistent, universal concern for anyone in rehab or post-surgery recovery, with no dependence on news cycles or seasonal interest",
+      "rewritten_title": "That Clicking in Your Rotator Cuff Could Be a Warning Sign | Do This 10-Second Test at Home",
+      "rewritten_hook": "Hold up your arm right now and do this \u2014 if you hear or feel a click, I need you to watch this entire video before your next workout."
+    }
+  ]
 }
