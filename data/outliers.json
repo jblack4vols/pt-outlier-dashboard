@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:12:49Z",
-  "next_run": "2026-12-08T07:12:49Z",
-  "channels_scanned": 2,
-  "outliers": [
-    {
-      "video_title": "Is Your Hip Pain Osteoarthritis or Hip Bursitis? (How to Tell)",
-      "video_url": "https://www.youtube.com/watch?v=anlj8qaLvqg",
-      "channel_name": "Rick Porter",
-      "channel_url": "https://www.youtube.com/channel/UCI9AaxnvZinufNZMvHLJNbg",
-      "subscriber_count": 795,
-      "views": 3358,
-      "channel_baseline_views": 509,
-      "multiplier": 6.6,
-      "published_at": "2026-11-11",
-      "days_since_posted": 25,
-      "trigger": "versus-battle",
-      "why_it_worked": "The title forces viewers to self-diagnose by pitting two common conditions against each other, making anyone with hip pain feel the video was made specifically for them. The phrase 'How to Tell' adds an actionable promise that the viewer will leave with a definitive answer, reducing uncertainty. This diagnostic framing taps into the frustration of people who've been in pain without a clear explanation, which drives high-intent clicks.",
-      "trend_or_evergreen": "evergreen \u2014 misdiagnosed shoulder and joint pain is a persistent problem that generates search traffic year-round regardless of season or news cycle",
-      "rewritten_title": "Is Your Shoulder Pain a Rotator Cuff Tear or Just Tendinitis? (How to Tell)",
-      "rewritten_hook": "Hold your arm out to the side like this \u2014 if you feel pain here, it could mean two very different things, and treating the wrong one will set you back months."
-    }
-  ]
+  "generated_at": "2026-12-08T07:09:39Z",
+  "next_run": "2026-12-09T07:09:39Z",
+  "channels_scanned": 3,
+  "outliers": []
 }
