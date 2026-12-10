@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-09T07:12:03Z",
-  "next_run": "2026-12-10T07:12:03Z",
+  "generated_at": "2026-12-10T07:12:19Z",
+  "next_run": "2026-12-11T07:12:19Z",
   "channels_scanned": 2,
-  "outliers": [
-    {
-      "video_title": "Rotator Cuff is key to shoulder health #rotatorcuff #shoulders",
-      "video_url": "https://www.youtube.com/watch?v=fA-DfWblDvw",
-      "channel_name": "Heafner Health Physical Therapy",
-      "channel_url": "https://www.youtube.com/channel/UCB2tO1tLBbDE6q8v3EDb_vA",
-      "subscriber_count": 11700,
-      "views": 1212,
-      "channel_baseline_views": 233,
-      "multiplier": 5.2,
-      "published_at": "2026-12-06",
-      "days_since_posted": 3,
-      "trigger": "curiosity gap",
-      "why_it_worked": "The word 'key' implies insider knowledge \u2014 that most people are missing one critical piece of shoulder health they don't know about. It creates a knowledge gap that feels easy to close in a short video, lowering the barrier to click. The niche hashtags also act as a targeting signal, pulling in exactly the audience already searching for rotator cuff content.",
-      "trend_or_evergreen": "evergreen \u2014 rotator cuff injuries are consistently one of the most searched shoulder conditions year-round, and 'shoulder health fundamentals' content never goes stale",
-      "rewritten_title": "The One Muscle Stopping Your Rotator Cuff From Healing #rotatorcuff #shoulderrecovery",
-      "rewritten_hook": "Open with: 'If your rotator cuff isn't healing, there's one muscle nobody is talking about \u2014 and it's probably the reason you're still in pain.'"
-    }
-  ]
+  "outliers": []
 }
