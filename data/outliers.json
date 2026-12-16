@@ -1,41 +1,24 @@
 {
-  "generated_at": "2026-12-14T07:22:03Z",
-  "next_run": "2026-12-15T07:22:03Z",
+  "generated_at": "2026-12-16T07:09:15Z",
+  "next_run": "2026-12-17T07:09:15Z",
   "channels_scanned": 2,
   "outliers": [
     {
-      "video_title": "Shoulder Pain \u0915\u0947 \u0938\u093e\u0925 \u0939\u093e\u0925\u094b\u0902 \u092e\u0947\u0902 Numbness | \u0935\u091c\u0939 \u0915\u094d\u092f\u093e \u0939\u0948 | Dr Chintan Desai",
-      "video_url": "https://www.youtube.com/watch?v=GH2agP-HS2g",
-      "channel_name": "Desai Shoulders",
-      "channel_url": "https://www.youtube.com/channel/UCV0QTtfh4FHKTU3WkeyEa3w",
-      "subscriber_count": 1380,
-      "views": 841,
-      "channel_baseline_views": 145,
-      "multiplier": 5.8,
-      "published_at": "2026-12-09",
-      "days_since_posted": 5,
-      "trigger": "fear of re-injury",
-      "why_it_worked": "The title combines two alarming symptoms together \u2014 shoulder pain AND hand numbness \u2014 which signals something more serious than a typical ache, triggering fear that the problem is spreading or worsening. The '\u0935\u091c\u0939 \u0915\u094d\u092f\u093e \u0939\u0948' (what is the reason) framing positions the video as a diagnostic answer, making viewers feel they must watch to rule out a dangerous cause. Featuring a named doctor adds authority, making it feel like a credible medical explanation rather than generic advice.",
-      "trend_or_evergreen": "evergreen \u2014 nerve-related shoulder symptoms causing arm or hand numbness is a persistent, high-anxiety search query that never goes out of season, especially among people post-injury or post-surgery",
-      "rewritten_title": "Rotator Cuff Pain AND Numb Fingers? Here's the Real Reason Nobody Tells You",
-      "rewritten_hook": "If your rotator cuff hurts AND your fingers are going numb, stop \u2014 because those two symptoms together mean something very specific is happening in your shoulder, and most people treating their rotator cuff are completely missing it."
-    },
-    {
-      "video_title": "Shoulder Surgery \u0915\u0947 \u092c\u093e\u0926 Cricket \u0915\u092c \u0916\u0947\u0932 \u0938\u0915\u0924\u0947 \u0939\u0948\u0902 | Dr Chintan Desai",
-      "video_url": "https://www.youtube.com/watch?v=9GYYHd46KlM",
-      "channel_name": "Desai Shoulders",
-      "channel_url": "https://www.youtube.com/channel/UCV0QTtfh4FHKTU3WkeyEa3w",
-      "subscriber_count": 1380,
-      "views": 447,
-      "channel_baseline_views": 145,
-      "multiplier": 3.1,
-      "published_at": "2026-11-19",
-      "days_since_posted": 25,
-      "trigger": "timeline anxiety",
-      "why_it_worked": "The title directly answers the most urgent question a post-surgical athlete has: when can I return to my sport? By pairing a specific medical procedure (shoulder surgery) with a beloved cultural activity (cricket), it speaks precisely to a high-intent audience desperate for a concrete timeline. The question format signals that a real answer is coming, not just vague advice, which makes clicking feel low-risk and high-reward.",
-      "trend_or_evergreen": "evergreen \u2014 return-to-sport timelines after shoulder surgery are a permanent concern for anyone who has had the procedure, regardless of when they find the video",
-      "rewritten_title": "How Long After Rotator Cuff Surgery Can You Throw, Swim, or Lift Again? | Dr. Answers",
-      "rewritten_hook": "Hold up a visual timeline graphic on screen and say: 'If your surgeon gave you a vague answer about returning to your sport, here is the exact month-by-month breakdown most patients never get told.'"
+      "video_title": "How does the TENS machine manage your pain?",
+      "video_url": "https://www.youtube.com/watch?v=M5KGGV5hxZI",
+      "channel_name": "Dr. Sonal Mathur",
+      "channel_url": "https://www.youtube.com/channel/UCzd8UM60TGoJl-MHQHQrROg",
+      "subscriber_count": 134,
+      "views": 729,
+      "channel_baseline_views": 61,
+      "multiplier": 12.0,
+      "published_at": "2026-10-23",
+      "days_since_posted": 54,
+      "trigger": "curiosity gap",
+      "why_it_worked": "The title asks a 'how does it work' question that most viewers have wondered about but never had answered \u2014 TENS machines are common in PT clinics yet feel mysterious. The word 'manage' rather than 'cure' or 'fix' is honest and credible, lowering skepticism while still promising a useful explanation. It targets people actively in pain or in recovery who are curious about a tool they may already be using or have been prescribed.",
+      "trend_or_evergreen": "evergreen \u2014 TENS machines have been used in physical therapy for decades and remain a standard recovery tool, so this question has persistent search demand regardless of timing",
+      "rewritten_title": "How Does a TENS Machine Help Rotator Cuff Pain? (What Your PT Isn't Explaining)",
+      "rewritten_hook": "Hold up a TENS machine to the camera and say: 'This little device is handed out constantly in PT clinics \u2014 but almost nobody knows how it actually stops your shoulder pain, so let me show you exactly what's happening inside your body when you turn it on.'"
     }
   ]
 }
