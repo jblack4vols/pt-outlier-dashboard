@@ -1,24 +1,41 @@
 {
-  "generated_at": "2026-12-16T07:09:15Z",
-  "next_run": "2026-12-17T07:09:15Z",
-  "channels_scanned": 2,
+  "generated_at": "2026-12-17T07:09:11Z",
+  "next_run": "2026-12-18T07:09:11Z",
+  "channels_scanned": 15,
   "outliers": [
     {
-      "video_title": "How does the TENS machine manage your pain?",
-      "video_url": "https://www.youtube.com/watch?v=M5KGGV5hxZI",
-      "channel_name": "Dr. Sonal Mathur",
-      "channel_url": "https://www.youtube.com/channel/UCzd8UM60TGoJl-MHQHQrROg",
-      "subscriber_count": 134,
-      "views": 729,
-      "channel_baseline_views": 61,
-      "multiplier": 12.0,
-      "published_at": "2026-10-23",
-      "days_since_posted": 54,
+      "video_title": "Rotator Cuff Repair: How Surgery Works and Recovery Steps",
+      "video_url": "https://www.youtube.com/watch?v=q0pCAd9_RdY",
+      "channel_name": "Dr Ben Szerlip Digest",
+      "channel_url": "https://www.youtube.com/channel/UCf_rbWJSgelmj3JYyjqiaww",
+      "subscriber_count": 17,
+      "views": 640,
+      "channel_baseline_views": 66,
+      "multiplier": 9.6,
+      "published_at": "2026-10-22",
+      "days_since_posted": 55,
       "trigger": "curiosity gap",
-      "why_it_worked": "The title asks a 'how does it work' question that most viewers have wondered about but never had answered \u2014 TENS machines are common in PT clinics yet feel mysterious. The word 'manage' rather than 'cure' or 'fix' is honest and credible, lowering skepticism while still promising a useful explanation. It targets people actively in pain or in recovery who are curious about a tool they may already be using or have been prescribed.",
-      "trend_or_evergreen": "evergreen \u2014 TENS machines have been used in physical therapy for decades and remain a standard recovery tool, so this question has persistent search demand regardless of timing",
-      "rewritten_title": "How Does a TENS Machine Help Rotator Cuff Pain? (What Your PT Isn't Explaining)",
-      "rewritten_hook": "Hold up a TENS machine to the camera and say: 'This little device is handed out constantly in PT clinics \u2014 but almost nobody knows how it actually stops your shoulder pain, so let me show you exactly what's happening inside your body when you turn it on.'"
+      "why_it_worked": "The title promises to demystify something most patients experience but never fully understand \u2014 what actually happens inside the surgery itself. Pairing 'how surgery works' with 'recovery steps' satisfies both pre-op anxiety and post-op confusion in a single promise, covering the full journey. It positions the viewer as someone gaining insider knowledge, which is a powerful pull for a vulnerable audience making high-stakes decisions.",
+      "trend_or_evergreen": "evergreen \u2014 rotator cuff tears are one of the most common orthopedic injuries across all ages and the need to understand surgery and recovery never fades with the news cycle",
+      "rewritten_title": "Rotator Cuff Surgery: What They Actually Do Inside Your Shoulder (And What Happens After)",
+      "rewritten_hook": "Show a simple diagram or surgical image of the shoulder and say: 'Most people go into rotator cuff surgery without knowing what's actually being fixed in there \u2014 here's exactly what your surgeon does, and what your body has to do after to heal it.'"
+    },
+    {
+      "video_title": "Shoulder Labral Repair: How Surgery Works & Recovery Timeline",
+      "video_url": "https://www.youtube.com/watch?v=KGrI67b5NEo",
+      "channel_name": "Dr Ben Szerlip Digest",
+      "channel_url": "https://www.youtube.com/channel/UCf_rbWJSgelmj3JYyjqiaww",
+      "subscriber_count": 17,
+      "views": 452,
+      "channel_baseline_views": 66,
+      "multiplier": 6.8,
+      "published_at": "2026-10-29",
+      "days_since_posted": 48,
+      "trigger": "timeline anxiety",
+      "why_it_worked": "The title combines a procedural explanation ('How Surgery Works') with a direct answer to the question patients obsess over before and after surgery ('Recovery Timeline'), reducing uncertainty at a high-stakes moment. People facing or recovering from labral repair are desperate for a concrete roadmap, and the colon structure signals the video delivers two distinct payoffs in one watch. The specificity of 'labral repair' filters exactly the right anxious audience and signals clinical credibility over generic advice.",
+      "trend_or_evergreen": "evergreen \u2014 shoulder surgeries happen year-round and patients search this question at every stage from diagnosis through rehab, making demand consistent and non-seasonal",
+      "rewritten_title": "Rotator Cuff Surgery: How the Repair Actually Works & When You'll Feel Normal Again",
+      "rewritten_hook": "Show a simple timeline graphic on screen and say: 'Most rotator cuff patients are told 6 months \u2014 but no one tells them what's actually happening inside their shoulder each week, so let me break that down right now.'"
     }
   ]
 }
