@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-19T07:07:46Z",
-  "next_run": "2026-12-20T07:07:46Z",
-  "channels_scanned": 12,
-  "outliers": []
+  "generated_at": "2026-12-20T07:09:38Z",
+  "next_run": "2026-12-21T07:09:38Z",
+  "channels_scanned": 15,
+  "outliers": [
+    {
+      "video_title": "Resson\u00e2ncia alterada: preciso operar o ombro? |  Dr. Edwin Sunada | Ortopedia | Ombro e Cotovelo",
+      "video_url": "https://www.youtube.com/watch?v=aQLxalBx0mc",
+      "channel_name": "Dr. Edwin Sunada | Ortopedia | Ombro e Cotovelo",
+      "channel_url": "https://www.youtube.com/channel/UCFxd7RQc-z4KFTgcQwAi_jw",
+      "subscriber_count": 923,
+      "views": 29642,
+      "channel_baseline_views": 6524,
+      "multiplier": 4.5,
+      "published_at": "2026-11-18",
+      "days_since_posted": 31,
+      "trigger": "fear of unnecessary surgery",
+      "why_it_worked": "The title directly addresses a moment of high anxiety: receiving an abnormal MRI result and fearing it means going under the knife. It reframes the narrative by implying the answer might be 'no,' which creates relief-seeking curiosity that compels clicks. The question format makes the viewer feel personally addressed, as if the doctor is speaking directly to their specific situation.",
+      "trend_or_evergreen": "evergreen \u2014 abnormal MRI findings and surgery anxiety are constant concerns for anyone with shoulder or rotator cuff issues, independent of any news cycle or seasonal trend",
+      "rewritten_title": "Your MRI Shows a Rotator Cuff Tear \u2014 Does That Actually Mean You Need Surgery?",
+      "rewritten_hook": "Hold up your MRI report to the camera or point to it on screen and say: 'Your doctor said your rotator cuff is torn \u2014 but that does NOT automatically mean you need surgery, and here's the proof.'"
+    },
+    {
+      "video_title": "Frozen Shoulder Treatment After a Year of Pain| Marcie\u2019s Procedure & Recovery",
+      "video_url": "https://www.youtube.com/watch?v=baBsrNoH9Kw",
+      "channel_name": "@FrozenShoulderSpecialists",
+      "channel_url": "https://www.youtube.com/channel/UC8JorW6OO9FRxroiz7t4b0Q",
+      "subscriber_count": 15,
+      "views": 328,
+      "channel_baseline_views": 92,
+      "multiplier": 3.6,
+      "published_at": "2026-10-21",
+      "days_since_posted": 59,
+      "trigger": "timeline anxiety",
+      "why_it_worked": "The phrase 'after a year of pain' validates the viewer's fear that their suffering could stretch on indefinitely, creating urgent identification for anyone already months into their own struggle. Pairing a named real person ('Marcie') with a concrete procedure and recovery arc signals this is proof-based, not generic advice. The combination of emotional suffering duration plus a tangible resolution makes the click feel like a shortcut to hope.",
+      "trend_or_evergreen": "evergreen \u2014 frozen shoulder and rotator cuff pain are chronic conditions people search at any stage of their recovery journey, with no dependency on news cycles or seasonal interest",
+      "rewritten_title": "Rotator Cuff Recovery After 14 Months of Pain | Jake's Surgery & What Finally Worked",
+      "rewritten_hook": "Open with the patient on screen and a subtitle reading '14 months of pain' while they say directly to camera: 'I was told I'd be better in six weeks \u2014 here's what actually happened.'"
+    }
+  ]
 }
