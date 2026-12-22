@@ -1,14 +1,6 @@
 {
   "note": "Channel IDs scanned in the last 4 weeks, keyed by the week they were first used. The scan script reads this to avoid recycling the same list and prunes entries older than 4 weeks automatically.",
   "weeks": {
-    "2026-11-23": [
-      "UCWrBchFgbKGULCS-rBnlD7g",
-      "UC0bqBHj0gHu0s8e-F4-IOcQ",
-      "UC1BunvMyt7uPSfx6Fh6czTA",
-      "UCwku3_nSxSIvYG9-GjvDTig",
-      "UC3o1V72HPdJTvhvhYcKtnRA",
-      "UCI2ByG57kHLeVbWgw1PgkmQ"
-    ],
     "2026-11-24": [
       "UCB6kjP5DqRuiQO6ILXAcv9w",
       "UC0gAYEE6wfBMNOCIt3bakGw",
@@ -187,6 +179,17 @@
       "UCP96-YlHauZEzc6Ghn0DeNg",
       "UCuq-4OlVmjshpt0p8MKpRLQ",
       "UC_xZGv-U-7VGUmaTbSfgnYA"
+    ],
+    "2026-12-22": [
+      "UCymjMvjLJYzSeLD0FP1raDw",
+      "UCPiiEOE-vPPNkpkt7KoD8iQ",
+      "UCLA8NVC39455ooZVNGbrSRA",
+      "UCpYykNo4KB2K0eOvW0f5u4g",
+      "UCKRWXwcZS-zC1Anx8-AjIhA",
+      "UC_-6RNfh6nfCZxILYDGBrXw",
+      "UCVjUfww0-0bEg5mZDpftyBQ",
+      "UCbsVOZgTNBxNmcPVvuLig7Q",
+      "UCwxKp4wOI8rX5oOGIFlG5XQ"
     ]
   }
 }
